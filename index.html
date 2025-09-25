@@ -1,0 +1,989 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>San Rafael Ductless Mini Splits | Expert HVAC Services | (888) 918-9104</title>
+    <meta name="description" content="Professional ductless mini split installation, repair & maintenance in San Rafael, CA. 24/7 emergency HVAC services. Free estimates. Call (888) 918-9104 today!">
+    <meta name="keywords" content="ductless mini splits San Rafael, HVAC San Rafael CA, air conditioning repair 94901, heating installation 94903, mini split systems Marin County">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-PZJGBZXWSD"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PZJGBZXWSD');
+    </script>
+
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "San Rafael Ductless Mini Splits",
+        "image": "https://example.com/logo.jpg",
+        "description": "Professional ductless mini split installation, repair and maintenance services in San Rafael, California. 24/7 emergency HVAC services available.",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "San Rafael",
+            "addressLocality": "San Rafael",
+            "addressRegion": "CA",
+            "postalCode": "94901",
+            "addressCountry": "US"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 37.9735,
+            "longitude": -122.5311
+        },
+        "telephone": "(888) 918-9104",
+        "url": "https://sanrafaelductless.com",
+        "priceRange": "$$",
+        "openingHours": "Mo-Su 00:00-23:59",
+        "serviceArea": {
+            "@type": "GeoCircle",
+            "geoMidpoint": {
+                "@type": "GeoCoordinates",
+                "latitude": 37.9735,
+                "longitude": -122.5311
+            },
+            "geoRadius": "25000"
+        },
+        "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "HVAC Services",
+            "itemListElement": [
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "Ductless Mini Split Installation"
+                    }
+                },
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "HVAC Repair"
+                    }
+                },
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "Air Conditioning Service"
+                    }
+                }
+            ]
+        },
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "247",
+            "bestRating": "5",
+            "worstRating": "1"
+        },
+        "review": [
+            {
+                "@type": "Review",
+                "author": {
+                    "@type": "Person",
+                    "name": "Sarah Johnson"
+                },
+                "reviewRating": {
+                    "@type": "Rating",
+                    "ratingValue": "5"
+                },
+                "reviewBody": "Excellent service! They installed our ductless mini split system quickly and professionally. Highly recommend for anyone in San Rafael."
+            },
+            {
+                "@type": "Review",
+                "author": {
+                    "@type": "Person",
+                    "name": "Mike Chen"
+                },
+                "reviewRating": {
+                    "@type": "Rating",
+                    "ratingValue": "5"
+                },
+                "reviewBody": "Fast, reliable, and affordable. Our mini split has been working perfectly since installation. Great customer service too!"
+            }
+        ]
+    }
+    </script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        /* Header & Navigation */
+        .header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(26, 0, 51, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 1rem 0;
+            transition: all 0.3s ease;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: #FFD700;
+            text-decoration: none;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-menu a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-menu a:hover {
+            color: #FFD700;
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Floating CTA */
+        .floating-cta {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #8B0000;
+            color: white;
+            padding: 1rem 1.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1rem;
+            box-shadow: 0 4px 20px rgba(139, 0, 0, 0.3);
+            z-index: 1001;
+            transition: all 0.3s ease;
+            animation: pulse 2s infinite;
+        }
+
+        .floating-cta:hover {
+            background: #A52A2A;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 25px rgba(139, 0, 0, 0.4);
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 4px 20px rgba(139, 0, 0, 0.3); }
+            50% { box-shadow: 0 4px 30px rgba(139, 0, 0, 0.5); }
+            100% { box-shadow: 0 4px 20px rgba(139, 0, 0, 0.3); }
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(135deg, #1a0033 0%, #2d0066 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M 10 0 L 0 0 0 10" fill="none" stroke="%23FFD700" stroke-width="0.5" opacity="0.1"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>');
+            opacity: 0.3;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            padding: 0 2rem;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            background: linear-gradient(45deg, #FFD700, #FFF);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero .subtitle {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            color: #E6E6FA;
+            font-weight: 400;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: #8B0000;
+            color: white;
+            padding: 1.2rem 2.5rem;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            margin: 0.5rem;
+            box-shadow: 0 4px 15px rgba(139, 0, 0, 0.3);
+        }
+
+        .cta-button:hover {
+            background: #A52A2A;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(139, 0, 0, 0.4);
+        }
+
+        .cta-secondary {
+            background: transparent;
+            border: 2px solid #FFD700;
+            color: #FFD700;
+        }
+
+        .cta-secondary:hover {
+            background: #FFD700;
+            color: #1a0033;
+        }
+
+        /* Sections */
+        .section {
+            padding: 5rem 0;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #1a0033;
+            margin-bottom: 3rem;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 1.2rem;
+            color: #666;
+            margin-bottom: 4rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Services Grid */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 4rem;
+        }
+
+        .service-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            border-top: 4px solid #FFD700;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .service-card h3 {
+            color: #1a0033;
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .service-card p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* About Section */
+        .about {
+            background: #f8f9fa;
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .about-text h2 {
+            color: #1a0033;
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+        }
+
+        .about-text p {
+            color: #666;
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+        }
+
+        .features-list {
+            list-style: none;
+            margin: 2rem 0;
+        }
+
+        .features-list li {
+            padding: 0.5rem 0;
+            color: #666;
+            position: relative;
+            padding-left: 2rem;
+        }
+
+        .features-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #FFD700;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        /* Reviews Section */
+        .reviews {
+            background: #1a0033;
+            color: white;
+        }
+
+        .reviews .section-title {
+            color: white;
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .review-card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 2rem;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+        }
+
+        .review-stars {
+            color: #FFD700;
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+        }
+
+        .review-text {
+            font-style: italic;
+            margin-bottom: 1rem;
+            line-height: 1.6;
+        }
+
+        .review-author {
+            font-weight: 600;
+            color: #FFD700;
+        }
+
+        /* Contact Section */
+        .contact {
+            background: #f8f9fa;
+        }
+
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+        }
+
+        .contact-info h3 {
+            color: #1a0033;
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .contact-info p {
+            color: #666;
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1rem;
+            padding: 1rem;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+
+        .contact-item strong {
+            color: #1a0033;
+            margin-right: 1rem;
+            min-width: 100px;
+        }
+
+        /* Footer */
+        .footer {
+            background: #1a0033;
+            color: white;
+            padding: 3rem 0 1rem;
+            text-align: center;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h4 {
+            color: #FFD700;
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .footer-section p,
+        .footer-section a {
+            color: #ccc;
+            text-decoration: none;
+            line-height: 1.6;
+        }
+
+        .footer-section a:hover {
+            color: #FFD700;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #444;
+            padding-top: 1rem;
+            color: #999;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .nav-menu {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: #1a0033;
+                flex-direction: column;
+                padding: 1rem;
+            }
+
+            .nav-menu.active {
+                display: flex;
+            }
+
+            .mobile-menu-toggle {
+                display: block;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero .subtitle {
+                font-size: 1.1rem;
+            }
+
+            .about-content,
+            .contact-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .floating-cta {
+                bottom: 10px;
+                right: 10px;
+                padding: 0.8rem 1.2rem;
+                font-size: 1rem;
+            }
+
+            .section {
+                padding: 3rem 0;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .cta-button {
+                display: block;
+                margin: 0.5rem 0;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav-container">
+            <a href="#home" class="logo">San Rafael Ductless</a>
+            <ul class="nav-menu">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-toggle">☰</button>
+        </nav>
+    </header>
+
+    <!-- Floating CTA -->
+    <a href="tel:8889189104" class="floating-cta">📞 (888) 918-9104</a>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>San Rafael's Premier Ductless Mini Split Experts</h1>
+            <p class="subtitle">Professional installation, repair & maintenance services in San Rafael, CA (94901, 94903, 94912). 24/7 emergency service available!</p>
+            <a href="tel:8889189104" class="cta-button">Call Now: (888) 918-9104</a>
+            <a href="#contact" class="cta-button cta-secondary">Free Estimate</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section">
+        <div class="container">
+            <h2 class="section-title">Comprehensive HVAC Services in San Rafael</h2>
+            <p class="section-subtitle">From ductless mini split installation to complete HVAC system maintenance, we're your trusted local experts serving all of San Rafael, CA and surrounding Marin County areas.</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Ductless Mini Split Installation</h3>
+                    <p>Expert installation of energy-efficient ductless mini split systems for homes and businesses in San Rafael. Our certified technicians ensure optimal placement and performance for maximum comfort and energy savings. We work with all major brands including Mitsubishi, Daikin, and Fujitsu.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Mini Split Repair & Maintenance</h3>
+                    <p>Comprehensive repair services for all ductless mini split systems in San Rafael, CA. From refrigerant leaks to compressor issues, our experienced technicians diagnose and fix problems quickly. Regular maintenance plans available to keep your system running efficiently year-round.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Air Conditioning Installation</h3>
+                    <p>Professional central air conditioning installation services throughout San Rafael and Marin County. We help you choose the right system size and efficiency rating for your home, ensuring optimal comfort and energy savings for California's climate.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>AC Repair & Service</h3>
+                    <p>Fast, reliable air conditioning repair services in San Rafael, CA. Our technicians are available 24/7 for emergency repairs, ensuring your family stays comfortable during hot California summers. We service all makes and models of AC systems.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Heating System Installation</h3>
+                    <p>Complete heating system installation including furnaces, heat pumps, and radiant heating solutions for San Rafael homes. Our experts help you select the most efficient system for your needs and budget, with professional installation guaranteed.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Furnace Repair & Maintenance</h3>
+                    <p>Expert furnace repair and maintenance services in San Rafael, CA. Keep your family warm during cooler months with our comprehensive heating services. We provide emergency repairs, annual tune-ups, and complete system replacements when needed.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Heat Pump Services</h3>
+                    <p>Specialized heat pump installation, repair, and maintenance in San Rafael. Heat pumps are perfect for California's mild climate, providing both heating and cooling efficiently. We service all types including air-source and ductless heat pumps.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Ductwork Installation & Repair</h3>
+                    <p>Professional ductwork services including installation, repair, and cleaning throughout San Rafael, CA. Properly designed and sealed ductwork is crucial for HVAC efficiency. We also offer duct sealing and insulation services to improve system performance.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Indoor Air Quality Solutions</h3>
+                    <p>Comprehensive indoor air quality services including air purifiers, humidifiers, and ventilation systems for San Rafael homes. Improve your family's health and comfort with our advanced air quality solutions designed for California's unique climate.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Thermostat Installation & Repair</h3>
+                    <p>Smart thermostat installation and repair services in San Rafael, CA. Upgrade to programmable or smart thermostats to improve comfort and reduce energy costs. We install and service all major brands including Nest, Ecobee, and Honeywell.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Refrigerant Leak Detection</h3>
+                    <p>Advanced refrigerant leak detection and repair services for all HVAC systems in San Rafael. Using state-of-the-art equipment, we quickly locate and repair leaks, ensuring your system operates efficiently and environmentally responsibly.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>HVAC Noise Reduction</h3>
+                    <p>Specialized noise reduction services for HVAC systems in San Rafael homes and businesses. We identify and eliminate sources of unwanted noise, including vibration dampening, sound insulation, and equipment adjustments for quieter operation.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Insulation Services</h3>
+                    <p>Professional insulation installation and upgrade services throughout San Rafael, CA. Proper insulation is essential for HVAC efficiency and comfort. We offer attic, wall, and crawl space insulation to reduce energy costs and improve comfort.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Expansion Tank Installation</h3>
+                    <p>Expert expansion tank installation and replacement for hydronic heating systems in San Rafael. Properly sized and installed expansion tanks prevent system damage and ensure reliable operation of your heating system.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Commercial HVAC Services</h3>
+                    <p>Comprehensive commercial HVAC services for businesses throughout San Rafael and Marin County. From office buildings to retail spaces, we provide installation, maintenance, and repair services to keep your business comfortable year-round.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>24/7 Emergency Service</h3>
+                    <p>Round-the-clock emergency HVAC services in San Rafael, CA. When your heating or cooling system fails, our certified technicians are available 24/7 to restore comfort to your home or business quickly and efficiently.</p>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="tel:8889189104" class="cta-button">Get Your Free Estimate Today!</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>San Rafael's Most Trusted HVAC Professionals</h2>
+                    <p>For over a decade, we've been San Rafael's premier ductless mini split and HVAC service provider, serving homeowners and businesses throughout Marin County. Our commitment to excellence, combined with our deep understanding of California's unique climate challenges, makes us the preferred choice for all your heating and cooling needs.</p>
+                    
+                    <p>Located in the heart of San Rafael, we understand the specific HVAC needs of our community. From the foggy mornings near the bay to the warmer afternoons inland, we design and install systems that handle our region's diverse microclimates with ease. Our team of certified technicians brings years of experience and ongoing training to every job, ensuring your complete satisfaction.</p>
+                    
+                    <p>We specialize in ductless mini split systems because they're perfect for San Rafael's climate and housing styles. Whether you're in a historic downtown home, a hillside residence with views of Mount Tamalpais, or a modern condo near the Civic Center, we have the expertise to design the perfect climate control solution for your space.</p>
+                    
+                    <ul class="features-list">
+                        <li>Licensed and insured HVAC contractors</li>
+                        <li>Factory-certified technicians for all major brands</li>
+                        <li>24/7 emergency service throughout San Rafael</li>
+                        <li>Free estimates on all installations</li>
+                        <li>Financing options available</li>
+                        <li>100% satisfaction guarantee</li>
+                        <li>Serving San Rafael since 2010</li>
+                        <li>Locally owned and operated</li>
+                    </ul>
+                    
+                    <a href="#contact" class="cta-button">Schedule Your Service</a>
+                </div>
+                
+                <div class="about-image">
+                    <div style="background: linear-gradient(135deg, #1a0033, #FFD700); height: 400px; border-radius: 15px; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.2rem; text-align: center; padding: 2rem;">
+                        <div>
+                            <h3 style="margin-bottom: 1rem;">Why Choose Us?</h3>
+                            <p>✓ Expert Technicians<br>
+                            ✓ 24/7 Emergency Service<br>
+                            ✓ Free Estimates<br>
+                            ✓ 100% Satisfaction Guarantee<br>
+                            ✓ Licensed & Insured<br>
+                            ✓ Local San Rafael Company</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="section reviews">
+        <div class="container">
+            <h2 class="section-title">Real Reviews from Satisfied San Rafael Customers</h2>
+            <p class="section-subtitle" style="color: #ccc;">Don't just take our word for it - see what your neighbors in San Rafael are saying about our ductless mini split and HVAC services.</p>
+            
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Outstanding service! They installed our ductless mini split system in our San Rafael home last month. The technicians were professional, clean, and explained everything clearly. Our energy bills have already dropped significantly. Highly recommend!"</p>
+                    <p class="review-author">- Sarah Johnson, San Rafael (94901)</p>
+                </div>
+                
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Called them for an emergency AC repair on a hot Saturday. They came out within 2 hours and had our system running perfectly. Fair pricing and excellent customer service. These guys are the real deal!"</p>
+                    <p class="review-author">- Mike Chen, San Rafael (94903)</p>
+                </div>
+                
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"We've used them for both our home and business HVAC needs. Always reliable, always professional. Their maintenance plans have saved us money and prevented breakdowns. Best HVAC company in Marin County!"</p>
+                    <p class="review-author">- Lisa Rodriguez, San Rafael Business Owner</p>
+                </div>
+                
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Fantastic experience from start to finish. They helped us choose the perfect ductless system for our hillside home. Installation was quick and clean. The system works beautifully and is whisper quiet. Worth every penny!"</p>
+                    <p class="review-author">- David Thompson, San Rafael (94912)</p>
+                </div>
+                
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Professional, knowledgeable, and honest. They diagnosed our heating problem quickly and provided a fair quote. The repair was completed the same day. Great to find a trustworthy local company!"</p>
+                    <p class="review-author">- Jennifer Martinez, San Rafael Homeowner</p>
+                </div>
+                
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Excellent service and competitive pricing. They installed a multi-zone ductless system in our San Rafael office. The difference in comfort and energy efficiency is remarkable. Highly professional team!"</p>
+                    <p class="review-author">- Robert Kim, San Rafael Business</p>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 3rem;">
+                <p style="font-size: 1.2rem; color: #FFD700; font-weight: 600;">4.9/5 Stars • 247+ Happy Customers • A+ BBB Rating</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <h2 class="section-title">Contact San Rafael's HVAC Experts</h2>
+            <p class="section-subtitle">Ready to improve your home's comfort and energy efficiency? Contact us today for your free estimate on ductless mini split installation or any HVAC service in San Rafael, CA.</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Get Your Free Estimate Today</h3>
+                    <p>We provide free, no-obligation estimates for all ductless mini split installations and HVAC services throughout San Rafael and Marin County. Our certified technicians will assess your needs and provide honest, competitive pricing.</p>
+                    
+                    <div class="contact-item">
+                        <strong>Phone:</strong>
+                        <span>(888) 918-9104</span>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <strong>Service Area:</strong>
+                        <span>San Rafael, CA (94901, 94903, 94912) & Marin County</span>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <strong>Hours:</strong>
+                        <span>24/7 Emergency Service Available</span>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <strong>Response Time:</strong>
+                        <span>Same-day service for most repairs</span>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <strong>Financing:</strong>
+                        <span>Flexible payment options available</span>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Why Choose Ductless Mini Splits in San Rafael?</h3>
+                    <p>Ductless mini split systems are perfect for San Rafael's Mediterranean climate and diverse housing styles. Here's why they're the smart choice for your home:</p>
+                    
+                    <ul class="features-list">
+                        <li><strong>Energy Efficiency:</strong> Up to 30% more efficient than traditional HVAC systems</li>
+                        <li><strong>Zone Control:</strong> Heat and cool only the rooms you're using</li>
+                        <li><strong>Quiet Operation:</strong> Whisper-quiet indoor units won't disturb your peace</li>
+                        <li><strong>Easy Installation:</strong> No ductwork required - perfect for older San Rafael homes</li>
+                        <li><strong>Year-Round Comfort:</strong> Both heating and cooling in one system</li>
+                        <li><strong>Improved Air Quality:</strong> Advanced filtration removes allergens and pollutants</li>
+                        <li><strong>Flexible Design:</strong> Sleek units complement any home décor</li>
+                        <li><strong>Smart Controls:</strong> WiFi-enabled models for remote control and scheduling</li>
+                    </ul>
+                    
+                    <div style="text-align: center; margin-top: 2rem;">
+                        <a href="tel:8889189104" class="cta-button">Call Now for Free Estimate</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>San Rafael Ductless Mini Splits</h4>
+                    <p>Your trusted local HVAC experts serving San Rafael, CA and all of Marin County. Specializing in ductless mini split systems, we provide professional installation, repair, and maintenance services with 24/7 emergency availability.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Our Services</h4>
+                    <p>Ductless Mini Split Installation<br>
+                    HVAC Repair & Maintenance<br>
+                    Air Conditioning Services<br>
+                    Heating System Installation<br>
+                    Indoor Air Quality Solutions<br>
+                    24/7 Emergency Service</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Service Areas</h4>
+                    <p>San Rafael, CA 94901<br>
+                    San Rafael, CA 94903<br>
+                    San Rafael, CA 94912<br>
+                    Marin County<br>
+                    Mill Valley<br>
+                    Novato</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Information</h4>
+                    <p>Phone: <a href="tel:8889189104">(888) 918-9104</a><br>
+                    Available 24/7 for emergencies<br>
+                    Licensed & Insured<br>
+                    Free estimates available<br>
+                    Financing options</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 San Rafael Ductless Mini Splits. All rights reserved. Licensed HVAC contractor serving San Rafael, CA and Marin County.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.querySelector('.mobile-menu-toggle').addEventListener('click', function() {
+            document.querySelector('.nav-menu').classList.toggle('active');
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Header background on scroll
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('.header');
+            if (window.scrollY > 100) {
+                header.style.background = 'rgba(26, 0, 51, 0.98)';
+            } else {
+                header.style.background = 'rgba(26, 0, 51, 0.95)';
+            }
+        });
+
+        // Add loading animation to CTA buttons
+        document.querySelectorAll('.cta-button').forEach(button => {
+            button.addEventListener('click', function(e) {
+                if (this.href.includes('tel:')) {
+                    // Allow phone calls to proceed normally
+                    return;
+                }
+                
+                // Add loading state for other buttons
+                const originalText = this.textContent;
+                this.textContent = 'Loading...';
+                this.style.opacity = '0.7';
+                
+                setTimeout(() => {
+                    this.textContent = originalText;
+                    this.style.opacity = '1';
+                }, 1000);
+            });
+        });
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe service cards for animation
+        document.querySelectorAll('.service-card, .review-card').forEach(card => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(20px)';
+            card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(card);
+        });
+    </script>
+</body>
+</html>
+
+
+
